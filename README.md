@@ -9,6 +9,7 @@ Symfony, REST API, ERP system integrations.
 ### Commercial experience
 - **E-commerce:** full-stack development on online stores, mainly PrestaShop (orders, pricing and VAT, stock sync). I work closely with non-technical colleagues to turn client needs into clear requirements. I'd rather clarify them in 10 minutes than rebuild a feature in 2 days.
 - **ERP integration:** connecting shops and APIs to legacy ERP systems, syncing products, stock and orders.
+- **Training & mentoring:** designed and delivered trainings and tutoring for people with disabilities. At work I run in-house trainings, write documentation and mentor interns.
 
 ### Certificates
 - Two certificates from [Bielik.ai](https://bielik.ai) local workshops (sponsored by Google)
