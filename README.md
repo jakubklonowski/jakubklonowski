@@ -2,8 +2,8 @@
 
 Symfony, REST API, ERP system integrations.
 
-**Stack:** PHP 7+, Symfony 7+, Doctrine, MySQL/MariaDB
-**Tooling:** PHPUnit, PHPStan, Claude, Docker, Git, Linux
+**Stack:** PHP 7+, Symfony 7+, Doctrine, MySQL/MariaDB</br>
+**Tooling:** PHPUnit, PHPStan, Claude, Docker, Git, Linux</br>
 **Also:** C#/.NET, Python, JS, PrestaShop e-commerce platform
 
 ### Commercial experience
